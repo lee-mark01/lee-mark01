@@ -21,6 +21,6 @@
 ## Experience
 
 <img src="assets/logos/plain.png" width="22" height="22" alt="" /> &nbsp; **금융투자교육 창업동아리 Plain 백엔드 파트** (2025.10 – 2026.09)  
-<img src="assets/logos/likelion.png" width="22" height="22" alt="" /> &nbsp; **멋쟁이사자처럼 14기 백엔드 파트** (2026.03 – 2026.12)  
+<img src="assets/logos/likelion.png" width="22" height="22" alt="" /> &nbsp; **멋쟁이사자처럼 인천대학교 14기 백엔드 파트** (2026.03 – 2026.12)  
 <img src="assets/logos/programmers.png" width="22" height="22" alt="" /> &nbsp; **프로그래머스 백엔드 부트캠프 - 우수상** (2026.06 – 2026.09)  
 <img src="assets/logos/actionpower.png" width="22" height="22" alt="" /> &nbsp; **액션파워 백엔드 인턴** (2026.10 – 2026.12)
