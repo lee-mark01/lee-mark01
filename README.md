@@ -8,7 +8,7 @@
 <div>
   <!--Body-->
   
-  ## 👀 About Me
+  ## About Me
   기술을 통해 현실 세계의 문제를 해결하는 엔지니어
 
 </div>
