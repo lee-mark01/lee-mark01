@@ -14,6 +14,12 @@
   #### :mortar_board: Computer Science & International Trade, Incheon National University(INU)
   <br/>
 
+  ## Experience
+
+  - **University Entrepreneurship Club** — Developed the backend of a financial education and simulated investment platform.
+  - **LIKELION (멋쟁이사자처럼)** — Built web and app projects through collaborative development.
+  - **Programmers Backend Bootcamp** — Completed a two-month backend engineering program and received a final project award for a commerce platform with AI-powered search.
+  - **ActionPower** — Backend Engineering Intern (2 months). Worked on AI-powered speech transcription services.
 
 </div>
 
