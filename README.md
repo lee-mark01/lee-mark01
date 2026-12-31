@@ -9,10 +9,7 @@
   <!--Body-->
   
   ## 👀 About Me
-  #### :raising_hand: I am a Computer Science Engineer from South Korea.<br/>
-  #### :fire: I aim to become a Backend Engineer.<br/>
-  #### :mortar_board: Computer Science & International Trade, Incheon National University(INU)
-  <br/>
+  기술을 통해 현실 세계의 문제를 해결하는 엔지니어
 
 </div>
 
